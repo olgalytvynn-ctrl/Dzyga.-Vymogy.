@@ -1,0 +1,8 @@
+{
+  "name": "Дзига — Книгарня-кав'ярня | Dzyga",
+  "description": "Затишна незалежна книгарня-кав'ярня «Дзига» (Dzyga): добірка книг, спешелті-кава, авторські чаї та атмосфера неспішного читання.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
